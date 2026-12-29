@@ -3,10 +3,10 @@
 One extension per IDE, named **Connect EveryWhere**, that does three things:
 
 1. **DSH integration**: the upstream Connect EveryWhere behavior (starts/stops `ewh`/`dsh`, embeds the DSH web page in a tool window). Unchanged.
-2. **IDE folder as DSH Workspace** (formerly the dsh-ide-sync patch): the extension tells the DSH page which folder the IDE has open. The DSH plugin `@local/dsh-ide-sync` (installed in the DSH profile, source in `../ide-sync`) then registers that folder as a Workspace and opens its latest conversation.
+2. **IDE folder as DSH Workspace** (formerly the dsh-ide-sync patch): the extension tells the DSH page which folder the IDE has open. The DSH plugin `@local/dsh-ide-sync` (installed in the DSH profile, source in `dsh-plugin/ide-sync`) then registers that folder as a Workspace and opens its latest conversation.
 3. **Live Coding** (formerly the separate "Live Coding Reveal" VS Code extension): when a file inside the IDE's project changes on disk from outside the editor (the DSH agent, scripts, git), the IDE opens the file and reveals the changed text with a typing animation.
 
-Base: upstream `everson-junior/DeepSeek-Harness-Everywhere` at `64d0354` (v1.3.4 + engine revert), branch `connect-everywhere-unified`.
+Base: upstream `everson-junior/everywhere-code` at `64d0354` (v1.3.4 + engine revert), branch `connect-everywhere-unified`.
 Unified version: **1.4.0** in every IDE (Visual Studio uses `1.4.0.0`, Eclipse `1.4.0.qualifier`).
 Artifacts go to `dist/` at this folder's root.
 
